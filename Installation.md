@@ -1,12 +1,12 @@
 # react-native-erxes-sdk
 
-`$ npm install react-native-erxes-library --save` 
+`$ npm install react-native-erxes-sdk --save` 
 or
-`$ yarn add react-native-erxes-library`
+`$ yarn add react-native-erxes-sdk`
 
 ### Mostly automatic installation
 
-`$ react-native link react-native-erxes-library`
+`$ react-native link react-native-erxes-sdk`
 
 ## iOS installation
 ```podfile
@@ -22,19 +22,23 @@ pod 'MaterialComponents',:modular_headers => true
 
 ## Open source
 ```javascript
-ErxesLibrary.init('https://example', 'brandCode');
+import ErxesSdk from 'react-native-erxes-sdk';
+
+ErxesSdk.init('https://example', 'brandCode');
 
 //then start erxes
-ErxesLibrary.start();
+ErxesSdk.start();
 ```
 
 
 
 ## Saas
 ```javascript
-ErxesLibrary.initSaas('companyName', 'brandCode');
+import ErxesSdk from 'react-native-erxes-sdk';
+
+ErxesSdk.initSaas('companyName', 'brandCode');
 
 //then start erxes
-ErxesLibrary.start(); 
+ErxesSdk.start(); 
 ```
  
