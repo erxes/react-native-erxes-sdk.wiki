@@ -1,26 +1,4 @@
-```javascript
-import ErxesSdk from 'react-native-erxes-sdk';
+## Requirements
 
-export default class App extends Component {
-  
-  componentDidMount() {
-    ErxesSdk.initSaas('testingbro', 'CRxbqw');
-  }
-  go = () => {
-    ErxesSdk.start();
-  };
-
-  render() {
-    return (
-      <View style={styles.container}>
-        <TouchableOpacity
-          onPress={() => {
-            this.go();
-          }}>
-          <Text style={styles.welcome}>Test it</Text>
-        </TouchableOpacity>
-      </View>
-    );
-  }
-}
-```
+* Minimum deployment target : iOS 11.0
+* Android minSdkVersion 21
