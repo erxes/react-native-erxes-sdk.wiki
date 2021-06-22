@@ -10,35 +10,31 @@ or
 
 ## iOS installation
 ```podfile
+platform :ios, '12.1'
 use_frameworks!
+use_modular_headers!
 
-pod 'SDWebImage', :modular_headers => true
-pod 'MaterialComponents',:modular_headers => true
 ```
 
 -  use use_frameworks! in podfile
 -  disable Flipper in podfile.
 
 
-## Open source
+## Run sdk
 ```javascript
 import ErxesSdk from 'react-native-erxes-sdk';
 
-ErxesSdk.init('https://example', 'brandCode');
-
+ErxesSdk.init(
+              brandCode,
+              apiUrl,
+              organizationName,
+              email,
+              phone,
+              data,
+              comapnyData,
+              code,
+            );
 //then start erxes
 ErxesSdk.start();
-```
-
-
-
-## Saas
-```javascript
-import ErxesSdk from 'react-native-erxes-sdk';
-
-ErxesSdk.initSaas('companyName', 'brandCode');
-
-//then start erxes
-ErxesSdk.start(); 
 ```
  
